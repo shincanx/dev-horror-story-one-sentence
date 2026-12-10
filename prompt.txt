@@ -1,0 +1,1 @@
+Build an entry for the make.fun bounty 'The One-Sentence Dev Horror Story' (https://make.fun/c/u-pad1221-the-one-sentence-dev-horror-story-767a61c9): a program that writes one horror story for developers in exactly one sentence of no more than 200 characters to /output/entry.txt.
